@@ -13,3 +13,4 @@ Sharing the tools I use along the way.
 ### 🧪 Pet Projects
 - **[LayoutLight](https://github.com/biyachuev/LayoutLight)** — macOS utility that makes the current keyboard layout visible
 - **[DoNotSleep](https://github.com/biyachuev/DoNotSleep)** — Minimal macOS menu bar app that prevents sleep via caffeinate
+<!-- profile -->
